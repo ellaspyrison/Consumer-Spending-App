@@ -1,0 +1,12 @@
+/* Main app background */
+.stApp {
+    background-color: #fce4ec;
+}
+/* Sidebar background */
+[data-testid="stSidebar"] {
+    background-color: #fce4ec; 
+}
+/* Top header bar background */
+[data-testid="stHeader"] {
+    background-color: #fce4ec;
+}
