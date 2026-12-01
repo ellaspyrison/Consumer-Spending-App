@@ -7,7 +7,7 @@ def load_data():
     conn = sqlite3.connect('data/database.db', check_same_thread=False)
     query = """
         SELECT 
-            d.household_id, d.income_before_taxes, d.age, d.family_size, 
+            d.household_id, d.quarter, d.income_before_taxes, d.age, d.family_size, 
             d.num_earners, d.num_vehicles, d.region, d.sex, d.marital_status, 
             d.race, d.housing_tenure, d.education_level,
             s.annual_amount,

@@ -35,6 +35,7 @@ def add_filter(column_name, label):
     return st.sidebar.selectbox(label, options)
 
 
+sel_quarter = add_filter('quarter', 'Survey Quarter')
 sel_region = add_filter('region', 'Region')
 sel_education = add_filter('education_level', 'Education Level')
 sel_marital = add_filter('marital_status', 'Marital Status')
@@ -68,6 +69,8 @@ sel_age = st.sidebar.slider(
 )
 
 filtered_df = df.copy()
+if sel_quarter != "All":
+    filtered_df = filtered_df[filtered_df['quarter'] == sel_quarter]
 if sel_region != "All":
     filtered_df = filtered_df[filtered_df['region'] == sel_region]
 if sel_education != "All":
